@@ -1,6 +1,9 @@
 # Iteratie 1 (3 - ... juni)
+
+## Maandag 3 juni
+
 <details>
-<summary>Maandag 3 juni: Briefing/Debriefing </summary>
+<summary> Briefing/Debriefing </summary>
 <br>
 Ben ingedeeld in het groepje die voor het strategisch ontwerp bureau, Fabrique een opdracht moet maken. Deze opdracht luid: het maken van een infinite canvas.
 
