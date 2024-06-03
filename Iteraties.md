@@ -1,5 +1,5 @@
 # Iteratie 1
 <details>
-<summary>... </summary>
+<summary>Maandag 3 juni: Briefing/Debriefing </summary>
 ...
 </details>
