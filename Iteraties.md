@@ -114,3 +114,5 @@ In slack is door Judith/Felix het volgende beantwoord:
 - Slack: We houden contact met de opdrachtgevers via slack.
 - Donderdagen: We hebben elke week een feedback ronde op donderdagen voor hulp/vragen/vorderingen.
 </details>
+
+- Node opzetten: [commit](https://github.com/fdnd-task/proof-of-concept/commit/bdf25e02dff157af86c7d0ee0983bcfdd168a2e5)
