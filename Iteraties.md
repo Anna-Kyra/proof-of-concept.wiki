@@ -1,5 +1,101 @@
 # Iteratie 1
 <details>
 <summary>Maandag 3 juni: Briefing/Debriefing </summary>
-...
+<br>
+Ben ingedeeld in het groepje die voor het strategisch ontwerp bureau, Fabrique een opdracht moet maken. Deze opdracht luid: het maken van een infinite canvas.
+
+## Voorbereiding briefing
+We hebben een template gemaakt voor onze vragen over de briefing in een google forms document gezet, zodat iedereen van het groepje erbij kunt komen. Deze is ook tijdens/aan het eind van de briefing ingevuld.
+
+[Briefing voorbereiding.pdf](https://github.com/user-attachments/files/15538854/Briefing.voorbereiding.pdf)
+
+<details>
+<summary>  Zie Briefing voorbereiding.pdf preview
+
+  </summary>
+<br>
+
+![Briefing voorbereiding_Pagina_1](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/a84b8ec5-9f53-4f18-8283-75039fb04bfc)
+![Briefing voorbereiding_Pagina_2](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/e2acceaf-f10f-411f-ab6b-aa42c845a76a)
+![Briefing voorbereiding_Pagina_3](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/b936c904-d04d-459f-be80-95e9d3a4df8f)
+</details>
+
+## Briefing
+Wanneer we bij het Amsterdamse kantoor van de fabrique waren aangekomen werden we door Judith (fullstacker) en Felix (UX designer) verwelkomt. <br>
+
+### Presentatie
+In de briefing presentatie hebben ze uitgelegd hoe hun bedrijf in elkaar zit en wat de opdracht inhoud.
+We hebben de opdracht gedeelte van deze presentatie in slack (professionele discord) opgestuurd gekregen na deze briefing:
+
+[opdracht-fabrique.pdf](https://github.com/user-attachments/files/15539057/opdracht-fabrique.pdf)
+
+<details>
+<summary>  Zie opdracht-fabrique.pdf preview </summary>
+<br>
+
+![opdracht-fabrique_Pagina_1](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/4dc7ba8e-fcf8-4414-86f5-95f4a3756ded)
+![opdracht-fabrique_Pagina_2](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/a9625bac-eed0-4d55-b9b0-f41d798de715)
+![opdracht-fabrique_Pagina_3](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/c850a40b-b168-4fe0-9bbe-2c617c68027e)
+![opdracht-fabrique_Pagina_4](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/6830063d-d67b-4196-b85e-7cabfeab2ccb)
+![opdracht-fabrique_Pagina_5](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/09cf0f61-8e54-4a7e-b716-cab84f54f295)
+![opdracht-fabrique_Pagina_6](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/da98809d-74b7-4ff4-b117-b249ecd1c0c9)
+![opdracht-fabrique_Pagina_7](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/8a2362f6-3da4-4bb2-94a9-76cd6569c8e2)
+![opdracht-fabrique_Pagina_8](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/298e82c2-3966-44b2-a587-9f43c43878f4)
+
+</details>
+
+#### Belangrijke punten:
+**Requirements:**
+* API driven
+* Responsive
+* SEO friendly
+* Accessible (WCAG AA)
+* Multilingual (LTR & RTL)
+* Performant
+
+**Infinite canvas:**
+* Randomized objects on load
+* Zoomable (200% in, 50% out)
+* Pannable (hence infinite)
+* Filterable (on hover)
+
+**Good to mention:**
+* Infinite canvas logic, think it through
+* Fonts are ffa (use any Latin and Arabic font)
+* Navigation can be hardcoded (EN / AR)
+* Hamburger (menu overlay) can be dismissed
+* Search is just a field, no endpoint
+
+**Bonus points:**
+* new/random images
+* sweet performance on tablets/phones
+* Hamburger menu actually working to create an overlay menu on desktop & mobile
+
+### Aantekeningen
+Tijdens deze briefing heb ik aantekeningen gemaakt in mijn notitie boekje.
+
+<details>
+<summary>  Zie notitieboekje preview </summary>
+<br>
+
+![WhatsApp Image 2024-06-03 at 22 08 39](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/8ed77c98-0dc9-4223-9680-74a6588d6eee)
+![WhatsApp Image 2024-06-03 at 22 08 39 (1)](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/9e50ffdf-4c5f-40a0-8262-8095896679a1)
+
+</details>
+
+## Debriefing
+
+### Antwoord
+In slack is door Judith/Felix het volgende beantwoord:
+
+## Communicatie middelen
+### Binnen de groep
+- Discord: We gaan voornamelijk contact op nemen via discord.
+- Fysiek: Wanneer we fysiek op school zijn kunnen we elkaar te hulp schieten.
+- Teams: Dit contact houden we als we vragen hebben met de docenten.
+- Google Drive: Dit hebben we opgezet voor bv de briefing/debriefing en eventueel nog andere documenten.
+
+### Met de opdrachtgever:
+- Slack: We houden contact met de opdrachtgevers via slack.
+- Donderdagen: We hebben elke week een feedback ronde op donderdagen voor hulp/vragen/vorderingen.
 </details>
