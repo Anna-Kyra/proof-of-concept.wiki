@@ -3,7 +3,7 @@
 ## Maandag 3 juni
 
 <details>
-<summary> Briefing/Debriefing </summary>
+<summary> Briefing/Debriefing: </summary>
 <br>
 Ben ingedeeld in het groepje die voor het strategisch ontwerp bureau, Fabrique een opdracht moet maken. Deze opdracht luid: het maken van een infinite canvas.
 
@@ -115,4 +115,4 @@ In slack is door Judith/Felix het volgende beantwoord:
 - Donderdagen: We hebben elke week een feedback ronde op donderdagen voor hulp/vragen/vorderingen.
 </details>
 
-- Node opzetten: [commit](https://github.com/fdnd-task/proof-of-concept/commit/bdf25e02dff157af86c7d0ee0983bcfdd168a2e5)
+Node opzetten: [commit](https://github.com/fdnd-task/proof-of-concept/commit/bdf25e02dff157af86c7d0ee0983bcfdd168a2e5)
