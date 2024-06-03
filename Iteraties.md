@@ -1,5 +1,5 @@
 # Iteratie 1
-<detail>
+<details>
 <summary>... </summary>
 ...
-</detal>
+</details>
