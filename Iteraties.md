@@ -1,4 +1,4 @@
-# Iteratie 1
+# Iteratie 1 (3 - ... juni)
 <details>
 <summary>Maandag 3 juni: Briefing/Debriefing </summary>
 <br>
