@@ -84,6 +84,18 @@ Tijdens deze briefing heb ik aantekeningen gemaakt in mijn notitie boekje.
 </details>
 
 ## Debriefing
+Na aanleiding van de briefing is er een debriefing gemaakt met onze groep.
+
+[Fabrique-debriefing-FDND.pdf](https://github.com/user-attachments/files/15539317/Fabrique.Amsterdam.pdf)
+
+<details>
+<summary>  Zie Fabrique-debriefing-FDND.pdf preview </summary>
+<br>
+
+![Fabrique Amsterdam_Pagina_1](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/ced18112-002a-4e60-a75a-bf7f662e71c8)
+![Fabrique Amsterdam_Pagina_2](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/abf4f531-0066-47d9-a536-23d996082349)
+
+</details>
 
 ### Antwoord
 In slack is door Judith/Felix het volgende beantwoord:
