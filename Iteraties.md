@@ -116,3 +116,5 @@ In slack is door Judith/Felix het volgende beantwoord:
 </details>
 
 Node opzetten: [commit](https://github.com/fdnd-task/proof-of-concept/commit/bdf25e02dff157af86c7d0ee0983bcfdd168a2e5)
+
+# Dinsdag 4 juni
