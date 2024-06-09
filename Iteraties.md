@@ -1,4 +1,4 @@
-# Iteratie 1 (3 - ... juni)
+# Iteratie 1 (3 - 7 juni)
 
 * **Opdracht:** het maken van een infinite canvas met afbeeldingen van het Qatar museum. 
 * **Core functionaliteit:** Afbeeldingen zien + website in Engels/Arabisch
@@ -612,3 +612,11 @@ Antwoord van Rukiya:
 * Succes met je project, het ziet er al goed uit
 
 </details>
+
+
+***
+
+
+***
+
+# Iteratie 2 (7 / ... juni)
