@@ -2,6 +2,7 @@
 Opdracht: het maken van een infinite canvas met afbeeldingen van het Qatar museum. 
 Core functionaliteit: Afbeeldingen zien + website in Engels/Arabisch
 
+## Briefing/Debriefing
 <details>
 <summary> Briefing/Debriefing, wat is de opdracht en wat zijn de regels (maandag 3 juni) </summary>
 <br>
@@ -103,7 +104,13 @@ Na aanleiding van de briefing is er een debriefing gemaakt met onze groep.
 ### Antwoord
 In slack is door Judith/Felix het volgende beantwoord:
 
+</details>
+
 ## Communicatie middelen
+<details>
+<summary> Welke communicatie middelen er worden intern (medestudenten) en extern (opdrachtgever)</summary>
+<br>
+
 ### Binnen de groep
 - Discord: We gaan voornamelijk contact op nemen via discord.
 - Fysiek: Wanneer we fysiek op school zijn kunnen we elkaar te hulp schieten.
@@ -113,7 +120,9 @@ In slack is door Judith/Felix het volgende beantwoord:
 ### Met de opdrachtgever:
 - Slack: We houden contact met de opdrachtgevers via slack.
 - Donderdagen: We hebben elke week een feedback ronde op donderdagen voor hulp/vragen/vorderingen.
+
 </details>
 
-## Na de de opdracht hebben geanalyseerd is de node code opgezet: [commit](https://github.com/fdnd-task/proof-of-concept/commit/bdf25e02dff157af86c7d0ee0983bcfdd168a2e5)
+## Node opzetten
+Na de de opdracht hebben geanalyseerd is de node code opgezet: [commit](https://github.com/fdnd-task/proof-of-concept/commit/bdf25e02dff157af86c7d0ee0983bcfdd168a2e5)
 
