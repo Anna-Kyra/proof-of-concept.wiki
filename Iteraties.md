@@ -590,3 +590,25 @@ header ul {
 ```
 
 <details>
+
+
+
+
+## Code review iteratie 1 (vrijdag 7 juni)
+<details> 
+<summary> Code review over de eerste iteratie code </summary>
+
+* Issue van code review eerste iteratie: [issue #1](https://github.com/Anna-Kyra/proof-of-concept/issues/1)
+
+Bij deze code review heb ik de opdracht uitgelegd en heb ik het volgende gevraagd:
+* Kijken of de ejs if statements goed zijn met engels en arabisch
+* Ideeën hoe ik de afbeeldingen oneindig kan laten scrollen
+* CSS/HTML validation
+
+Antwoord van Rukiya:
+* je if statement werkt nu goed dat is mooi
+* Geen idee hoe je dat moet doen maar volgens mij heeft Koop al een aantal tips gegeven.
+* Je css code ziet er netjes uit, je zou iets meer comments kunnen zetten voor mensen die je code nog nooit hebben gezien.
+* Succes met je project, het ziet er al goed uit
+
+</details>
