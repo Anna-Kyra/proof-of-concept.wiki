@@ -17,7 +17,7 @@ De website wiki is gemaakt op chronologische volgorde om zo de iteraties die er 
 Heb voor mijzelf eerst notities of chronologische volgorde gemaakt met de DLC kopjes. Hierbij zijn de iteraties ook beschreven, maar bij de iteratie pagina is dit bij elkaar gevoegd en beter beschreven.
 
 * [Analyseren](https://github.com/Anna-Kyra/proof-of-concept/wiki/1.-Analyseren)
-* Ontwerpen
+* [Ontwerpen](https://github.com/Anna-Kyra/proof-of-concept/wiki/2.-Ontwerpen)
 * Bouwen
 * Integreren
 * Testen
