@@ -589,9 +589,7 @@ header ul {
 //etc.
 ```
 
-<details>
-
-
+</details>
 
 
 ## Code review iteratie 1 (vrijdag 7 juni)
@@ -620,3 +618,10 @@ Antwoord van Rukiya:
 ***
 
 # Iteratie 2 (7 / ... juni)
+* Het maken van een meerdere pagina knop zonder JS.
+
+## **Samenvatting Iteratie 2**: <br>
+
+
+***
+
