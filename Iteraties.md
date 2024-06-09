@@ -471,3 +471,122 @@ header ul {
 ```
 
 </details>
+
+
+## Eerste browser test (woensdag 5 Juni)
+
+<details> 
+<summary> Ik heb de websites getest eerst in Chrome en daarna in Firefox en Safari. </summary>
+
+### Chrome
+Chrome is de browser waar deze pagina word gemaakt. Dus dit is de voorbeeld website voor alle andere browsers.
+<img width="1793" alt="Naamloos_Pagina_1" src="https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/a55a134c-6c81-4393-b8bc-73e52ee58e4e">
+
+### Firefox
+Werkt perfect, net als in chrome
+![Scherm­afbeelding 2024-06-09 om 16 30 54](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/d3801b90-1dac-46ed-bac6-80fe4e4cc135)
+
+### Safari 1
+Het blijkt na het testen dat safari veel css styling niet pakt.
+![Scherm­afbeelding 2024-06-06 om 11 16 05](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/964c3920-e83d-4e8a-8604-d764734ff275)
+
+### Safari 2
+Blijkbaar ondersteund Safari CSS nesting nog niet zo goed, lokaal laat de 'can I use' weten dat de laatste versies van Safari dit wel ondersteund. Na veel geprobeerd te hebben kwam ik hier achter. De CSS nesting op de pseudo elementen werken tevens wel.
+![Scherm­afbeelding 2024-06-09 om 16 39 03](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/50805f7a-572c-4d30-911a-7feb7d29c02f)
+
+> [Safari bug fix commit](https://github.com/fdnd-task/proof-of-concept/commit/8fe02f57ae27d8c776f735ee1ed31a383fc65a6f)
+
+#### Code voor fix
+```CSS
+header nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: white;
+    align-items: center;
+    z-index: 5;
+    width: 100%;
+    padding: 5px 2em 5px 5px;
+
+    text-transform: uppercase;
+    font-weight: bold;
+    height: 70px;
+
+    svg {
+        height: 100%;
+        width: auto;
+    }  
+
+    a {
+        all: unset;
+        cursor: pointer;
+        line-height: 1.25em;
+        display: inline-block;
+        text-align: justify;
+
+        p {
+            width: 100%;
+            text-align: left;
+            text-align: justify;
+
+            &:lang(ar) {
+                unicode-bidi: isolate;
+                text-align: justify;
+
+            }
+
+        }
+
+
+        &:hover {
+            text-decoration: underline;
+        }
+
+    }
+    .icon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    height: 70px;         
+}
+```
+
+#### Code na fix
+```CSS
+header nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: white;
+    align-items: center;
+    border-bottom: 0.1rem solid black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    width: 100%;
+    padding: 5px 2em 5px 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+    height: 70px; 
+    
+    &:lang(ar) {
+        padding: 5px 5px 5px 2em;
+    }
+}
+
+header ul {
+    display: -webkit-flex;
+    display: flex ;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 1em;
+}
+
+//etc.
+```
+
+<details>
