@@ -123,6 +123,39 @@ In slack is door Judith/Felix het volgende beantwoord:
 
 </details>
 
+## Onderzoek voor infinite canvas:
+<details>
+<summary> Onderzoek over een pannable/zoomable website </summary>
+<br>
+
+### code stuff:
+- [Stackoverflow uitleg](https://stackoverflow.com/questions/64835486/how-to-make-an-infinite-html5-canvas-which-can-be-zoomed-and-panned)
+- [HTML 5 whiteboard canvas (Tom Humphries)](https://medium.com/@tom.humph/creating-an-infinite-whiteboard-97527e886712)
+- [Infinite canvas code + uitleg](https://github.com/Azeirah/infinite-canvas)
+- [Infinite canvas zoom + pan uitleg](https://www.sandromaglione.com/articles/infinite-canvas-html-with-zoom-and-pan)
+- [Notebox code (met typescript)](https://codesandbox.io/p/sandbox/infinite-canvas-react-nhfbb0?file=%2Fsrc%2Fmodules%2Fstate%2FCanvasStore.ts)
+- [Canvas pan + zoom](https://harrisonmilbradt.com/articles/canvas-panning-and-zooming)
+
+<br>
+
+- [Youtube canvas tutorial playlist](https://youtube.com/playlist?list=PLSxgVLtIB0IFmQGuVMSE_wDHPW5rq4Ik7&si=-AbKtvW0wLJflg8B)
+- [Youtube canvas tutorial 2](https://www.youtube.com/watch?v=3GqUM4mEYKA)
+
+### Voorbeelden:
+- [Google best things](https://shopping.google.com/m/bestthings/)
+- [GSAP? met foto's](https://gsap.com/community/forums/topic/23529-infinite-canvas-effect-with-gsap/)
+
+
+Bevindingen/denkproces:
+- je moet de offset x en offset y waarnemen?
+- Bij inzoomen moet je de offset x en offset y veranderen (content moet opnieuw gelezen worden?)?
+- HTML5 word er gebruikt om een `<canvas>` te maken (werkt niet meer als javascript het niet meer doet) 
+Ik kan hierbij de html tag `<noscript>` gebruiken en hierbij de images te genereren waarbij je probs verticaal kan scrollen. Waarschijnlijk kan je het met css dat ook infinite maken.
+
+</details>
+
 ## Node opzetten
 Na de de opdracht hebben geanalyseerd is de node code opgezet: [commit](https://github.com/fdnd-task/proof-of-concept/commit/bdf25e02dff157af86c7d0ee0983bcfdd168a2e5)
+
+
 
