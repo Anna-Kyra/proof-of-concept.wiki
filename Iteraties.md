@@ -168,5 +168,61 @@ Ik kan hierbij de html tag `<noscript>` gebruiken en hierbij de images te genere
 ## Node opzetten (maandag 3 juni)
 Na de de opdracht hebben geanalyseerd is de node code opgezet: [commit](https://github.com/fdnd-task/proof-of-concept/commit/bdf25e02dff157af86c7d0ee0983bcfdd168a2e5)
 
+## Eerste schetsen (dinsdag 4 juni)
+Had schetsen gemaakt en daarna met Joost en Sanne over deze opdracht gepraat. Joost zei dat ik gebruik moet maken van animation scrolling.
+
+<details>
+<summary> Eerste schets fase van het infinite canvas met hulp van mijn bevindingen + hulp van docenten  </summary>
+<br>
+
+## Opdracht Wireflow naar ServerSide
+1. Vraag opdrachtgever: Een infinite canvas maken die kan zoomen + pan.
+2. Core functionaliteit: Afbeeldingen van heet museum laten zien.
+3. Verschillende schets technieken om grip te krijgen op de opdracht:
+
+## Eerste schets
+<details open>
+<summary></summary>
+
+![WhatsApp Image 2024-06-05 at 11 14 33](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/69ab4e48-a223-4c7d-8918-93749481e29a)
+
+</details>
+
+Het gebruik maken van canvas word afgeraden (kan ook niet zonder JS niet PE of accessibel).
+
+## Sanne schetsen
+<details open>
+<summary></summary>
+
+![WhatsApp Image 2024-06-05 at 11 14 34 (1)](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/88766002-efaf-45a4-bab8-68e80c8bd292)
+![WhatsApp Image 2024-06-05 at 11 14 34 (2)](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/8f797025-fccc-464e-ad05-f25f7335d413)
+![WhatsApp Image 2024-06-05 at 11 14 34 (3)](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/e8400235-b0c9-4857-8ebe-7bd116f144e9)
+![WhatsApp Image 2024-06-05 at 11 14 35](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/747bd079-1032-4774-89ad-52da816c4c8e)
+
+Sanne heeft opties aan me gegeven om dit PE te kunnen maken. Het idee is om op `onscroll`/`click` event `li` elementen random te clonen met javascript. Ook heeft hij uitgelegd dat `columns` een ding is in CSS om zo wanneer JS niet aanwezig is de afbeeldingen met columns displayen.
+
+</details>
+
+## Eind schetsen week 1
+<details open>
+<summary></summary>
+
+![WhatsApp Image 2024-06-05 at 11 14 34](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/029782f2-7f2b-4c8d-801a-1aa207cdc621)
+> Schetsen zonder en met JS
+
+![WhatsApp Image 2024-06-05 at 11 14 35 (1)](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/ddd4c3e3-19bc-47a0-b982-4bdaf8f6c194)
+> Wat ik nodig heb voor het javascript gedeelte
+
+</details>
+
+Ik ga wanneer er geen Javascript aanwezig is word de afbeeldingen met css `column` gedisplayed.
+
+Wanneer Javascript aanwezig is het idee om random elementen te clonen die al in de viewport aanwezig is. 
+
+<br>
+
+Heb dit met een [codepen](https://github.com/Anna-Kyra/proof-of-concept/wiki/3.-Bouwen#codepen) getest zie bouwen.
 
 
+
+</details>
