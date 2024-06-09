@@ -169,7 +169,6 @@ Ik kan hierbij de html tag `<noscript>` gebruiken en hierbij de images te genere
 Na de de opdracht hebben geanalyseerd is de node code opgezet: [commit](https://github.com/fdnd-task/proof-of-concept/commit/bdf25e02dff157af86c7d0ee0983bcfdd168a2e5)
 
 ## Eerste schetsen (dinsdag 4 juni)
-Had schetsen gemaakt en daarna met Joost en Sanne over deze opdracht gepraat. Joost zei dat ik gebruik moet maken van animation scrolling.
 
 <details>
 <summary> Eerste schets fase van het infinite canvas met hulp van mijn bevindingen + hulp van docenten  </summary>
@@ -181,6 +180,8 @@ Had schetsen gemaakt en daarna met Joost en Sanne over deze opdracht gepraat. Jo
 3. Verschillende schets technieken om grip te krijgen op de opdracht:
 
 ## Eerste schets
+Had schetsen gemaakt en daarna met Joost en Sanne over deze opdracht gepraat. Joost zei dat ik gebruik moet maken van animation scrolling.
+
 <details open>
 <summary></summary>
 
