@@ -18,6 +18,6 @@ Heb voor mijzelf eerst notities of chronologische volgorde gemaakt met de DLC ko
 
 * [Analyseren](https://github.com/Anna-Kyra/proof-of-concept/wiki/1.-Analyseren)
 * [Ontwerpen](https://github.com/Anna-Kyra/proof-of-concept/wiki/2.-Ontwerpen)
-* Bouwen
+* [Bouwen](https://github.com/Anna-Kyra/proof-of-concept/wiki/3.-Bouwen)
 * Integreren
 * Testen
