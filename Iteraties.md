@@ -240,3 +240,16 @@ https://codepen.io/the_legends_of_panda/pen/eYaWMYv?editors=1011
 Heb in codepen het clonen die ik in mijn [schetsen](https://github.com/Anna-Kyra/proof-of-concept/wiki/2.-Ontwerpen#eind-schetsen-week-1) heb getest.
 
 </details>
+
+
+
+## Opzet PE zonder JS (woensdag 5 juni)
+
+<details>
+<summary> Hier is de opzet van de website zonder JS te gebruiken (functional/reliable laag van de PE piramide) </summary>
+
+Heb een opzet gemaakt met hoe de site eruit ziet zonder JS. Het idee is om de img te laten zien met een horizontale scroll, omdat de afbeeldingen laten zien het belangrijkste is voor de gebruiker.
+
+- [Content zonder JS](https://github.com/fdnd-task/proof-of-concept/commit/2f1974d24668454fdc49c15e5527b8ae601c2a81) (alleen de img)
+- [Header v1](https://github.com/fdnd-task/proof-of-concept/commit/2c6dadd22f5d31e81333bb5c4a13bcb0dd2e56ef)
+- [Footer v1](https://github.com/fdnd-task/proof-of-concept/commit/f87aa6eb0e7a5944126ab2b514fcfe9b7619eb00)
