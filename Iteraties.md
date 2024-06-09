@@ -631,11 +631,12 @@ Antwoord van Rukiya:
 <details>
 <summary> Had feedback gekregen om paginering te gebruiken van koop. + met @starting in css start je in het midden van de pagina feedback van Sanne. Daar gaan deze schetsen over. </summary>
 
+<br>
+
 Feedback gekregen van koop om paginering te gebruiken om de afbeeldingen in te laden.
 
 <details open>
 <summary> Schetsen over paginering </summary>
-<br>
 
 ## Schetsen Koop uitleg
 ![20240607_115419](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/ed59c33c-99f8-4203-86c2-934541fd33a9)
