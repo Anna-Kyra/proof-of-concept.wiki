@@ -1,7 +1,23 @@
 Welcome to the proof-of-concept wiki!
 
 # Fabrique - Infinite canvas
-Opdracht: het maken van een infinite canvas.
+### Opdracht: 
+Het maken van een infinite canvas.
 Het idee van het infinite canvas is een image bibliotheek waar je oneindig doorheen kan gaan, hierbij moeten er random afbeeldingen uit de api worden gegenereerd. Hierbij willen ze dat je kan zoomen + pan gebruiken qua navigatie. 
 
 De website moet ook van engels naar Arabisch worden vertaald, dus er moet naar right to left en left to right reading worden gekeken.
+
+# Navigatie
+## Iteraties nav
+De website wiki is gemaakt op chronologische volgorde om zo de iteraties die er zijn verlopen aan te duiden.
+* Iteratie 1: 
+* Iteratie 2: 
+
+## DLC navigatie
+Heb voor mijzelf eerst notities of chronologische volgorde gemaakt met de DLC kopjes. Hierbij zijn de iteraties ook beschreven, maar bij de iteratie pagina is dit bij elkaar gevoegd en beter beschreven.
+
+* 1. Analyseren
+* 2. Ontwerpen
+* 3. Bouwen
+* 4. Integreren
+* 5. Testen
