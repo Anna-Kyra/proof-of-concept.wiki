@@ -4,6 +4,10 @@
 * **Opdracht:** het maken van een infinite canvas met afbeeldingen van het Qatar museum. 
 * **Core functionaliteit:** Afbeeldingen zien + website in Engels/Arabisch
 
+## Commits
+* Eerste commit: [Node opzetten ](https://github.com/fdnd-task/proof-of-concept/commit/bdf25e02dff157af86c7d0ee0983bcfdd168a2e5)
+* laatste commit: [footer v5 (responsive)](https://github.com/fdnd-task/proof-of-concept/commit/fb2ad71ca9443090b1a4bfa895ad191336efb897) 
+
 ## **Samenvatting Iteratie 1**: <br>
 In deze iteratie is onderzoek gedaan naar:
 * Wat de opdracht is en welke regels hier aan verbonden zijn
@@ -621,6 +625,10 @@ Antwoord van Rukiya:
 # Iteratie 2 (7 / ... juni)
 **Website live link:** [infinite-canvas](https://proof-of-concept-cqs9.onrender.com)
 * Het maken van een meerdere pagina knop zonder JS.
+
+## Commits
+* Eerste commit: 
+* laatste commit: 
 
 ## **Samenvatting Iteratie 2**: <br>
 
