@@ -262,3 +262,212 @@ Heb een opzet gemaakt met hoe de site eruit ziet zonder JS. Het idee is om de im
 </details>
 
 </details>
+
+
+
+## Engels naar Arabisch (donderdag 6 juni)
+<details>
+<summary> Highlighting code van Engelse naar Arabische pagina </summary>
+
+
+<details>
+<summary> Preview engelse pagina </summary>
+
+<img width="1793" alt="Naamloos_Pagina_1" src="https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/cc66f801-43ad-4aa7-9614-23898a74edf8">
+
+
+</details>
+
+<details>
+<summary> Preview arabische pagina </summary>
+
+<img width="1793" alt="Naamloos_Pagina_2" src="https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/4106980d-0841-4f94-893e-ad78c17cb906">
+
+
+</details>
+
+### Menu
+In het menu is er een knop aanwezig om de website te troggelen van het Engels naar het Arabisch. Hierbij moest nagedacht worden naar de lees richting van de website (Engels 'left to right' - Arabisch 'right to left').
+In deze code staan er ook al tekst die al in het arabisch is geschreven hierbij is de `lang="ar"`in het element zelf geschreven. Plus de direction `dir="rtl` is hierbij geschreven om te laten zien dat de tekst rechts lijnend moet zijn.
+> hierbij de code van het hele menu [permalink](https://github.com/Anna-Kyra/proof-of-concept/blob/fb2ad71ca9443090b1a4bfa895ad191336efb897/views/partials/nav.ejs#L1-L76). Deze nav pagina is in als een partial opgemaakt.
+
+#### Engels naar Arabisch knop:
+**Node Get routes**
+In de server JS is van het zelfde index document andere routes gemaakt om van taal te veranderen. In de .ejs files worden if statements gebruikt om de taal te veranderen.
+```JS
+// ROUTES
+app.get('/', function (request, response) {  
+    response.render('index', {
+        current: '/en', //om te laten zien dat dit de engelse pagina is
+        images: imagesData.data
+    })
+})
+
+app.get('/ar', function (request, response) {  
+    response.render('index', {
+        current: '/ar', //om te laten zien dat dit de arabische pagina is
+        images: imagesData.data        
+    })
+})
+```
+
+**HTML**
+In de html is voor de knop om de taal te veranderen deze knop gemaakt. Van de get route is alleen de `current` anders en zou wordt de taal en de link veranderd. De `lang` tag word hier gebruikt, omdat dit in een andere taal is dan de rest van de pagina (in de html `lang`).
+```HTML
+        <li class="mobile-hidden">
+            <% if (current == '/en') { %> 
+                <a href="/ar"  lang="ar" dir="rtl">العربية</a> 
+            <% } %> 
+            <% if (current == '/ar') { %> 
+                <a href="/" lang="en" dir="ltr">English</a>  
+            <% } %>
+
+        </li>
+```
+
+### engels en arabische code
+**Wel lang in code**
+In deze code worden de twee talen boven elkaar laten zien ondanks de taal van de pagina, daarom is de 'lang' tag hier belangrijk
+```HTML
+        <li class="tablet-hidden">
+            <a href="">
+                <p lang="ar" dir="rtl">زيـــارة</p> 
+                <p lang="en" dir="ltr">Visit</p> 
+            </a>
+        </li>
+```
+
+**Geen lang in code**
+In deze code is de taal hetzelfde als de rest van de pagina. Daarom is het niet nodig om de `lang` in het element te plaatsen, omdat dit al word gedaan in de `html` tag in de head.
+```HTML
+        <li>
+            <a href="" class="icon">
+                <svg height="30" shape-rendering="crispEdges" viewBox="0 0 30 30" width="30" xmlns="http://www.w3.org/2000/svg"><path d="M7 11.5h16v2H7z"></path><path d="M7 17.5h16v2H7z"></path></svg>
+                <% if (current == '/en') { %> 
+                    menu
+                <% } %> 
+                <% if (current == '/ar') { %> 
+                    قائمة
+                <% } %>   
+            </a>
+        </li>
+```
+
+### CSS styling
+In de CSS word de `tekst-align` en `direction` veranderd voor de twee talen. Met de pseudo element `*:lang()` word de taal genoemd van alle elementen. (de `color` was voor het testen. Dit gaat weg bij het refactoren).
+> The :lang() CSS pseudo-class matches elements based on the language they are determined to be in. - [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:lang)
+```CSS
+*:lang(ar) {
+    text-align: right;
+    /* color: red; */
+    direction: rtl;
+    -webkit-locale: "ar";
+}
+
+*:lang(en) {
+    text-align: left;
+    /* color: blue; */
+    direction: ltr;
+    -webkit-locale: "en";
+}
+```
+
+## Safari bug (CSS nesting)
+Blijkbaar ondersteund Safari CSS nesting nog niet zo goed, lokaal laat de 'can I use' weten dat de laatste versies van Safari dit wel ondersteund. Na veel geprobeerd te hebben kwam ik hier achter. De CSS nesting op de pseudo elementen werken tevens wel.
+
+> [Safari bug fix commit](https://github.com/fdnd-task/proof-of-concept/commit/8fe02f57ae27d8c776f735ee1ed31a383fc65a6f)
+
+#### Code voor fix
+```CSS
+header nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: white;
+    align-items: center;
+    z-index: 5;
+    width: 100%;
+    padding: 5px 2em 5px 5px;
+
+    text-transform: uppercase;
+    font-weight: bold;
+    height: 70px;
+
+    svg {
+        height: 100%;
+        width: auto;
+    }  
+
+    a {
+        all: unset;
+        cursor: pointer;
+        line-height: 1.25em;
+        display: inline-block;
+        text-align: justify;
+
+        p {
+            width: 100%;
+            text-align: left;
+            text-align: justify;
+
+            &:lang(ar) {
+                unicode-bidi: isolate;
+                text-align: justify;
+
+            }
+
+        }
+
+
+        &:hover {
+            text-decoration: underline;
+        }
+
+    }
+    .icon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    height: 70px;         
+}
+```
+
+#### Code na fix
+```CSS
+header nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: white;
+    align-items: center;
+    border-bottom: 0.1rem solid black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    width: 100%;
+    padding: 5px 2em 5px 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+    height: 70px; 
+    
+    &:lang(ar) {
+        padding: 5px 5px 5px 2em;
+    }
+}
+
+header ul {
+    display: -webkit-flex;
+    display: flex ;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 1em;
+}
+
+//etc.
+```
+
+</details>
