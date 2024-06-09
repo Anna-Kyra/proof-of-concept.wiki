@@ -2,9 +2,9 @@
 * **Opdracht:** het maken van een infinite canvas met afbeeldingen van het Qatar museum. 
 * **Core functionaliteit:** Afbeeldingen zien + website in Engels/Arabisch
 
-## Briefing/Debriefing
+## Briefing/Debriefing (maandag 3 juni)
 <details>
-<summary> Briefing/Debriefing, wat is de opdracht en wat zijn de regels (maandag 3 juni) </summary>
+<summary> Briefing/Debriefing, wat is de opdracht en wat zijn de regels </summary>
 <br>
 Ben ingedeeld in het groepje die voor het strategisch ontwerp bureau, Fabrique een opdracht moet maken. Deze opdracht luid: het maken van een infinite canvas.
 
@@ -106,7 +106,7 @@ In slack is door Judith/Felix het volgende beantwoord:
 
 </details>
 
-## Communicatie middelen
+## Communicatie middelen (maandag 3 juni)
 <details>
 <summary> Welke communicatie middelen er worden intern (medestudenten) en extern (opdrachtgever)</summary>
 <br>
@@ -123,7 +123,7 @@ In slack is door Judith/Felix het volgende beantwoord:
 
 </details>
 
-## Onderzoek voor infinite canvas:
+## Onderzoek voor infinite canvas: (maandag 3 juni)
 <details>
 <summary> Onderzoek over een pannable/zoomable website </summary>
 <br>
@@ -154,7 +154,7 @@ Ik kan hierbij de html tag `<noscript>` gebruiken en hierbij de images te genere
 
 </details>
 
-## Node opzetten
+## Node opzetten (maandag 3 juni)
 Na de de opdracht hebben geanalyseerd is de node code opgezet: [commit](https://github.com/fdnd-task/proof-of-concept/commit/bdf25e02dff157af86c7d0ee0983bcfdd168a2e5)
 
 
