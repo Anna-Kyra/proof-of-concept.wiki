@@ -11,7 +11,7 @@ De website moet ook van engels naar Arabisch worden vertaald, dus er moet naar r
 ## Iteraties nav
 De website wiki is gemaakt op chronologische volgorde om zo de iteraties die er zijn verlopen aan te duiden.
 * [Iteratie 1: ](https://github.com/Anna-Kyra/proof-of-concept/wiki/Iteraties#iteratie-1-3---7-juni)
-* Iteratie 2: 
+* [Iteratie 2: ](https://github.com/Anna-Kyra/proof-of-concept/wiki/Iteraties#iteratie-2-7---juni)
 
 ## DLC navigatie
 Heb voor mijzelf eerst notities of chronologische volgorde gemaakt met de DLC kopjes. Hierbij zijn de iteraties ook beschreven, maar bij de iteratie pagina is dit bij elkaar gevoegd en beter beschreven.
