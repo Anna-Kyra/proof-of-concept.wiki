@@ -224,6 +224,22 @@ Wanneer Javascript aanwezig is het idee om random elementen te clonen die al in 
 
 Heb dit met een [codepen](https://github.com/Anna-Kyra/proof-of-concept/wiki/3.-Bouwen#codepen) getest zie bouwen.
 
+</details>
 
+## Experiment clonen codepen
+# Dinsdag 4 juni
+## Handige linkjes
+- [getBoundingClientRect() ](https://developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect)
+> returns value top, height, width, etc.
+
+
+
+## Codepen
+<details>
+<summary> Heb in een codepen geëxperimenteerd met het clonen van elementen in JS </summary>
+
+https://codepen.io/the_legends_of_panda/pen/eYaWMYv?editors=1011
+
+Heb in codepen het clonen die ik in mijn [schetsen](https://github.com/Anna-Kyra/proof-of-concept/wiki/2.-Ontwerpen#eind-schetsen-week-1) heb getest.
 
 </details>
