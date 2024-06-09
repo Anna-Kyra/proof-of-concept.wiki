@@ -1,6 +1,6 @@
 # Iteratie 1 (3 - ... juni)
-Opdracht: het maken van een infinite canvas met afbeeldingen van het Qatar museum. 
-Core functionaliteit: Afbeeldingen zien + website in Engels/Arabisch
+* **Opdracht:** het maken van een infinite canvas met afbeeldingen van het Qatar museum. 
+* **Core functionaliteit:** Afbeeldingen zien + website in Engels/Arabisch
 
 ## Briefing/Debriefing
 <details>
