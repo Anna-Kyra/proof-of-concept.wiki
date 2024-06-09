@@ -3,7 +3,7 @@ Welcome to the proof-of-concept wiki!
 # Fabrique - Infinite canvas
 **Opdrachtgever:** [Fabrique](https://www.fabrique.nl)
 
-**Website live link:** infinite-canvas
+**Website live link:** [infinite-canvas](https://proof-of-concept-cqs9.onrender.com)
 
 **Opdracht:** Het maken van een infinite canvas. <br>
 Het idee van het infinite canvas is een image bibliotheek waar je oneindig doorheen kan gaan, hierbij moeten er random afbeeldingen uit de api worden gegenereerd. Hierbij willen ze dat je kan zoomen + pan gebruiken qua navigatie. <br>
