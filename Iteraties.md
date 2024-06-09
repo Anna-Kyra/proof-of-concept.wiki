@@ -253,3 +253,12 @@ Heb een opzet gemaakt met hoe de site eruit ziet zonder JS. Het idee is om de im
 - [Content zonder JS](https://github.com/fdnd-task/proof-of-concept/commit/2f1974d24668454fdc49c15e5527b8ae601c2a81) (alleen de img)
 - [Header v1](https://github.com/fdnd-task/proof-of-concept/commit/2c6dadd22f5d31e81333bb5c4a13bcb0dd2e56ef)
 - [Footer v1](https://github.com/fdnd-task/proof-of-concept/commit/f87aa6eb0e7a5944126ab2b514fcfe9b7619eb00)
+
+<details>
+<summary> Preview zonder JS </summary>
+
+<img width="1680" alt="Scherm­afbeelding 2024-06-06 om 11 09 45" src="https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/3c53ce47-08d5-4c6d-a028-0c81d7ed93b6">
+
+</details>
+
+</details>
