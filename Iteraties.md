@@ -1,6 +1,17 @@
 # Iteratie 1 (3 - ... juni)
+
 * **Opdracht:** het maken van een infinite canvas met afbeeldingen van het Qatar museum. 
 * **Core functionaliteit:** Afbeeldingen zien + website in Engels/Arabisch
+
+## **Samenvatting Iteratie 1**: <br>
+In deze iteratie is onderzoek gedaan naar:
+* Wat de opdracht is en welke regels hier aan verbonden zijn
+* Wat de de core functionaliteit van deze website is
+* Hoe de website eruit ziet in de functional/reliable laag (HTML first, daarna CSS, zonder JS) uit PE piramide
+* Eerste browser testen
+
+
+***
 
 ## Briefing/Debriefing (maandag 3 juni)
 <details>
