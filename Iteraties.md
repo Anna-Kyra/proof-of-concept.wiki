@@ -1,9 +1,9 @@
 # Iteratie 1 (3 - ... juni)
-
-## Maandag 3 juni
+Opdracht: het maken van een infinite canvas met afbeeldingen van het Qatar museum. 
+Core functionaliteit: Afbeeldingen zien + website in Engels/Arabisch
 
 <details>
-<summary> Briefing/Debriefing: </summary>
+<summary> Briefing/Debriefing, wat is de opdracht en wat zijn de regels (maandag 3 juni) </summary>
 <br>
 Ben ingedeeld in het groepje die voor het strategisch ontwerp bureau, Fabrique een opdracht moet maken. Deze opdracht luid: het maken van een infinite canvas.
 
