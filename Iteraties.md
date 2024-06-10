@@ -723,11 +723,11 @@ li.hier-starten div {
 ![WhatsApp Image 2024-06-10 at 11 23 40](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/cadffe3d-fb6d-4baf-9ebc-8380b18685e4)
 </details>
 
+## ✨Feedback Cyd✨
 <details>
 <summary> Feedback van ✨Cyd✨ voor het infinite scrollen </summary>
 <br>
 
-## ✨Feedback Cyd✨
 Code over het infinite scrollen Cyd: https://gist.github.com/Sidstumple/9fa084f5237f139791d8c67053a1941c 
 
 <details>
