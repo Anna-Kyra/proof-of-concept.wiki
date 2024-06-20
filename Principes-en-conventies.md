@@ -1,4 +1,4 @@
-# Principes en conventies die aanbod zijn gekomen sprint 10, 11, 12
+## Principes en conventies die aanbod zijn gekomen sprint 10, 11, 12
 responsive images, feature branches, pull requests, loading optimization, CLS, Performance, Client side fetching, form validation, view transitions, client side fetching, PE, pleasurable UI(animations, transitions etc), client side scripting for UX, Mobile first, refactoren, zero-state-schets, Breakdown schets
 
 ### Welke ik heb gedaan in dit project:
