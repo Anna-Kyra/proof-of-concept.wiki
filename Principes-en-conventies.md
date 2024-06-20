@@ -1,9 +1,8 @@
 Principes en conventies die aanbod zijn gekomen sprint 10, 11, 12
 responsive images, feature branches, pull requests, loading optimization, CLS, Performance, Client side fetching, form validation, view transitions, client side fetching, PE, pleasurable UI(animations, transitions etc), client side scripting for UX, Mobile first, refactoren, zero-state-schets, Breakdown schets
 
-Welke ik heb gedaan in dit project:
+### Welke ik heb gedaan in dit project:
 - Progressive enhancement: gefocust op eerst HTML en eerst de corefunctionaliteit hebben zonder JS
-- Loading optimization:
 - Responsive images: op gecodeerd, maar avif en wepb werkt nogsteeds niet goed
 - Mobile first: eerst mobile (1 kolom), tablet en desktop in media queries
 - Refactoren: refractor opdracht bij een medestudent (Kaan)
@@ -11,10 +10,13 @@ Welke ik heb gedaan in dit project:
 - Feature branches: refractor opdracht bij een medestudent (patches)
 - Breakdown schets: Veel verschillende schetsen om het infinite gedeelte te snappen
 - Zero-state schets: opdracht
+- user testing
+- Loading optimization: heb er wel over nagedacht om hier rekening mee te houden, maar ik heb een column display en hierbij weet je niet welke images in de viewport zijn en welke niet. Dus daarom zijn alle images lazy loading eager
 
-Waar ik nog niet aantoe gekomen ben:
+### Waar ik nog niet aantoe gekomen ben:
 - Viewtransitions: Had er nog geen tijd voor gehad, heb wel de pre CSS day gevolgd dus heb een wat beter idee hoe dit werkt
 - Loading skeleton: ben daar nog niet aan toegekomen, ik beschouw dit meer als een pleasurable feature
 - Pleasurable UI: heb deze sprint niet veel kunnen doen in het pleasurable UI gedeelte
 - Client side fetching: ben hier niet aantoegekomen deze opdracht, form filter was bijzaak voor deze opdracht
 - UML diagram: had maar 1 link en pagina, dus had voor deze opdracht geen UML diagram gemaakt
+- Loading optimization: heb er wel over nagedacht om hier rekening mee te houden, maar ik heb een column display en hierbij weet je niet welke images in de viewport zijn en welke niet. Dus daarom zijn alle images lazy loading eager
