@@ -656,6 +656,13 @@ Feedback gekregen van koop om paginering te gebruiken om de afbeeldingen in te l
 
 </details>
 
+</details>
+
+## Feedback Sanne (vrijdag 7 juni)
+
+<details>
+<summary> Met @starting in css start je in het midden van de pagina feedback van Sanne. Daar gaan deze schetsen over. </summary>
+
 ## Ander idee van Sanne
 Sanne had op CSS aan iemand gevraagd hoe ver je kan komen met infinite scrolling en blijkbaar kan je met chromium browsers met `@starting` in het midden beginnen van de pagina.
 
