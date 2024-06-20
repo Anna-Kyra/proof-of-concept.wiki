@@ -1031,3 +1031,14 @@ Normal-wheel script:
 ```HTML
 <script src="[https://gist.github.com/akella/11574989a9f3cc9e0ad47e401c12ccaf.js"></script>
 ```
+</details>
+
+## Zero state schets (Woensdag 12 juni)
+
+<details>
+<summary> preview zero-state schets </summary>
+<br> 
+
+![WhatsApp Image 2024-06-12 at 11 03 12](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/93421b23-6b17-4c05-ae42-87f911dd0f6c)
+
+</details>
