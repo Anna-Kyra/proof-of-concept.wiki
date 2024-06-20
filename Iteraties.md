@@ -627,10 +627,13 @@ Antwoord van Rukiya:
 * Het maken van een meerdere pagina knop zonder JS.
 
 ## Commits
-* Eerste commit: 
-* laatste commit: 
+* Eerste commit: [Pagination v1](https://github.com/fdnd-task/proof-of-concept/commit/8e02adecbcbb62f61760941b9c494c683320f600) 
+* laatste commit: [Merge pull request #8 from KaanKalmi/patch-3](https://github.com/fdnd-task/proof-of-concept/commit/3f5f88936182d85852a12b8eb33c44b4f394be02)
 
 ## **Samenvatting Iteratie 2**: <br>
+- Paginatie/load more als de website geen JS heeft
+- Experimenten post met more button/pagination
+- Schetsen na feedback van docenten
 
 
 ***
