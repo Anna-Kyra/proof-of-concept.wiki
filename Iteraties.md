@@ -658,7 +658,7 @@ Feedback gekregen van koop om paginering te gebruiken om de afbeeldingen in te l
 
 </details>
 
-## Feedback Sanne (vrijdag 7 juni)
+## Feedback Sanne + schetsen (vrijdag 7 juni)
 
 <details>
 <summary> Met @starting in css start je in het midden van de pagina feedback van Sanne. Daar gaan deze schetsen over. </summary>
