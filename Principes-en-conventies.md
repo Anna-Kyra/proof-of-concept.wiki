@@ -4,9 +4,10 @@ responsive images, feature branches, pull requests, loading optimization, CLS, P
 ### Welke ik heb gedaan in dit project:
 - Progressive enhancement: gefocust op eerst HTML en eerst de corefunctionaliteit hebben zonder JS
 > Hier heb ik op gefocust in de iteratie 1 en 2. Dit kan je zien in mijn schetsen en codes in deze iteraties. Ik heb in het begin ook twee schetsen gemaakt met en zonder JS.
+
 Links:
 [Iteratie 1](https://github.com/Anna-Kyra/proof-of-concept/wiki/Iteraties#iteratie-1-3---7-juni)
-Iteratie 2
+[Iteratie 2](https://github.com/Anna-Kyra/proof-of-concept/wiki/Iteraties#iteratie-2-7---juni)
 Ontwerpen
 Bouwen
 
