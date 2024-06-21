@@ -54,7 +54,9 @@ Links:
 > Heb veel verschillende schetsen gehad en na feedback heb ik deze schetsen verbeterd. Ik heb daarom veel verschillende breakdown schetsen gemaakt over de feedback die ik heb gekregen met de nadruk op moeilijke dingen. Link naar [ontwerpfase](https://github.com/Anna-Kyra/proof-of-concept/wiki/2.-Ontwerpen)
 
 - Zero-state schets: opdracht
+![WhatsApp Image 2024-06-12 at 11 03 12](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/93421b23-6b17-4c05-ae42-87f911dd0f6c)
 > Opdracht waar de zero state van de website is geschetst. Hierbij is ook geschreven wie de gebruiker is, wat gebruiker op de website komt doen en wat de codefunctionaliteit is. [Link naar zero-state schets](https://github.com/Anna-Kyra/proof-of-concept/wiki/2.-Ontwerpen#zero-state-schets)
+
 
 - user testing
 
