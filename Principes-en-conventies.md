@@ -4,6 +4,12 @@ responsive images, feature branches, pull requests, loading optimization, CLS, P
 ### Welke ik heb gedaan in dit project:
 - Progressive enhancement: gefocust op eerst HTML en eerst de corefunctionaliteit hebben zonder JS
 > Hier heb ik op gefocust in de iteratie 1 en 2. Dit kan je zien in mijn schetsen en codes in deze iteraties. Ik heb in het begin ook twee schetsen gemaakt met en zonder JS.
+Links:
+[Iteratie 1](https://github.com/Anna-Kyra/proof-of-concept/wiki/Iteraties#iteratie-1-3---7-juni)
+Iteratie 2
+Ontwerpen
+Bouwen
+
 - Responsive images: op gecodeerd, maar avif en wepb werkt nogsteeds niet goed
 - Mobile first: eerst mobile (1 kolom), tablet en desktop in media queries
 - Refactoren: refractor opdracht bij een medestudent (Kaan)
