@@ -57,10 +57,20 @@ Links:
 ![WhatsApp Image 2024-06-12 at 11 03 12](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/93421b23-6b17-4c05-ae42-87f911dd0f6c)
 > Opdracht waar de zero state van de website is geschetst. Hierbij is ook geschreven wie de gebruiker is, wat gebruiker op de website komt doen en wat de codefunctionaliteit is. [Link naar zero-state schets](https://github.com/Anna-Kyra/proof-of-concept/wiki/2.-Ontwerpen#zero-state-schets)
 
+***
 
 - user testing
+> heb bij de usertest 2 scenarios om te testen gezegd. Ik heb hierbij een issue aangemaakt om dit te testen, maar ik heb dit wel fysiek gedaan. 
+* [Link naar usertest in wiki](https://github.com/Anna-Kyra/proof-of-concept/wiki/5.-Testen#user-test)
+* [Link naar issue](https://github.com/Anna-Kyra/proof-of-concept/issues/5)
+
 
 - Loading optimization: heb er wel over nagedacht om hier rekening mee te houden, maar ik heb een column display en hierbij weet je niet welke images in de viewport zijn en welke niet. Dus daarom zijn alle images lazy loading eager
+
+```HTML
+ <img src="https://fdnd-agency.directus.app/assets/<%= randomImage.image.id %>" alt="<%= randomImage.title %>" height="<%= randomImage.image.height %>" width="<%= randomImage.image.width %>" loading="eager">
+```
+> Ookal is eager de default van lazy loading heb ik wel dit toegevoegd [Permalink](https://github.com/Anna-Kyra/proof-of-concept/blob/5baf3107f08f4fc88d4d080e7901489f35c95d12/views/index.ejs#L16C28-L16C235)
 
 ### Waar ik nog niet aantoe gekomen ben:
 - Viewtransitions: Had er nog geen tijd voor gehad, heb wel de pre CSS day gevolgd dus heb een wat beter idee hoe dit werkt
