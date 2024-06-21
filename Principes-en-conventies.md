@@ -64,6 +64,7 @@ Links:
 * [Link naar usertest in wiki](https://github.com/Anna-Kyra/proof-of-concept/wiki/5.-Testen#user-test)
 * [Link naar issue](https://github.com/Anna-Kyra/proof-of-concept/issues/5)
 
+***
 
 - Loading optimization: heb er wel over nagedacht om hier rekening mee te houden, maar ik heb een column display en hierbij weet je niet welke images in de viewport zijn en welke niet. Dus daarom zijn alle images lazy loading eager
 
@@ -71,6 +72,8 @@ Links:
  <img src="https://fdnd-agency.directus.app/assets/<%= randomImage.image.id %>" alt="<%= randomImage.title %>" height="<%= randomImage.image.height %>" width="<%= randomImage.image.width %>" loading="eager">
 ```
 > Ookal is eager de default van lazy loading heb ik wel dit toegevoegd [Permalink](https://github.com/Anna-Kyra/proof-of-concept/blob/5baf3107f08f4fc88d4d080e7901489f35c95d12/views/index.ejs#L16C28-L16C235)
+
+***
 
 ### Waar ik nog niet aantoe gekomen ben:
 - Viewtransitions: Had er nog geen tijd voor gehad, heb wel de pre CSS day gevolgd dus heb een wat beter idee hoe dit werkt
