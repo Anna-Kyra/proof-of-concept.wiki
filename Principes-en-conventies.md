@@ -11,9 +11,25 @@ Links:
 * [Ontwerpen](https://github.com/Anna-Kyra/proof-of-concept/wiki/2.-Ontwerpen)
 * [Bouwen](https://github.com/Anna-Kyra/proof-of-concept/wiki/3.-Bouwen)
 
+
 - Responsive images: op gecodeerd, maar avif en wepb werkt nogsteeds niet goed
+> [Permalink](https://github.com/Anna-Kyra/proof-of-concept/blob/5baf3107f08f4fc88d4d080e7901489f35c95d12/views/index.ejs#L12-L18)
+
+```HTML
+                    <a href="#">
+                        <picture>
+                            <!-- <source srcset="https://fdnd-agency.directus.app/assets/<%= randomImage.image.id %>?format=avif" type="image/avif">
+                            <source srcset="https://fdnd-agency.directus.app/assets/<%= randomImage.image.id %>?format=webp" type="image/webp"> -->
+                            <img src="https://fdnd-agency.directus.app/assets/<%= randomImage.image.id %>" alt="<%= randomImage.title %>" height="<%= randomImage.image.height %>" width="<%= randomImage.image.width %>" loading="eager">
+                        </picture>
+                    </a>
+```
+
 - Mobile first: eerst mobile (1 kolom), tablet en desktop in media queries
+> [Bouwen pagina](https://github.com/Anna-Kyra/proof-of-concept/wiki/3.-Bouwen)
+
 - Refactoren: refractor opdracht bij een medestudent (Kaan)
+
 - Pull request: refractor opdracht bij een medestudent (Kaan)
 - Feature branches: refractor opdracht bij een medestudent (patches)
 - Breakdown schets: Veel verschillende schetsen om het infinite gedeelte te snappen
