@@ -1132,7 +1132,7 @@ app.get('/ar', function (request, response) {
 ***
 
 
-# Iteratie 3 (3 - 7 juni)
+# Iteratie 3 (... - ... juni)
 **Website live link:** [infinite-canvas](https://proof-of-concept-cqs9.onrender.com)
 
 * Client side JS: het maken van het infinite gedeelte van het infinite canvas.
