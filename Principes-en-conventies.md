@@ -54,7 +54,10 @@ Links:
 > Heb veel verschillende schetsen gehad en na feedback heb ik deze schetsen verbeterd. Ik heb daarom veel verschillende breakdown schetsen gemaakt over de feedback die ik heb gekregen met de nadruk op moeilijke dingen. Link naar [ontwerpfase](https://github.com/Anna-Kyra/proof-of-concept/wiki/2.-Ontwerpen)
 
 - Zero-state schets: opdracht
+> Opdracht waar de zero state van de website is geschetst. Hierbij is ook geschreven wie de gebruiker is, wat gebruiker op de website komt doen en wat de codefunctionaliteit is. [Link naar zero-state schets](https://github.com/Anna-Kyra/proof-of-concept/wiki/2.-Ontwerpen#zero-state-schets)
+
 - user testing
+
 - Loading optimization: heb er wel over nagedacht om hier rekening mee te houden, maar ik heb een column display en hierbij weet je niet welke images in de viewport zijn en welke niet. Dus daarom zijn alle images lazy loading eager
 
 ### Waar ik nog niet aantoe gekomen ben:
