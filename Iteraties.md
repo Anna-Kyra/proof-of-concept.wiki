@@ -1127,3 +1127,23 @@ app.get('/ar', function (request, response) {
 > Qua infinite canvas: werk met query parameters op de URL (?offset=20 bijvoorbeeld) met een normale <a> link (core functionaliteit). En gebruik bijvoorbeeld een [Intersection Observer](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) als enhancement om te meten of je aan het eind van de viewport bent..
 
 </details>
+
+
+***
+
+
+# Iteratie 3 (3 - 7 juni)
+**Website live link:** [infinite-canvas](https://proof-of-concept-cqs9.onrender.com)
+
+* Client side JS: het maken van het infinite gedeelte van het infinite canvas.
+
+
+## Commits
+* Eerste commit: 
+* laatste commit: 
+
+## **Samenvatting Iteratie 3**: <br>
+Hier was het de bedoeling om met client side JS te werken om de website pannable, zoomable en infinite te maken. Dit was mij uiteindelijk niet gelukt, omdat ik de laatste week ziek was geworden kon ik niets meer uit men vingers krijgen.
+
+
+***
