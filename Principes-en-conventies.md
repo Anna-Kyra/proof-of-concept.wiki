@@ -8,7 +8,7 @@ responsive images, feature branches, pull requests, loading optimization, CLS, P
 Links:
 [Iteratie 1](https://github.com/Anna-Kyra/proof-of-concept/wiki/Iteraties#iteratie-1-3---7-juni)
 [Iteratie 2](https://github.com/Anna-Kyra/proof-of-concept/wiki/Iteraties#iteratie-2-7---juni)
-Ontwerpen
+[Ontwerpen](https://github.com/Anna-Kyra/proof-of-concept/wiki/2.-Ontwerpen)
 Bouwen
 
 - Responsive images: op gecodeerd, maar avif en wepb werkt nogsteeds niet goed
