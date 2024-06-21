@@ -1045,3 +1045,85 @@ Normal-wheel script:
 ![WhatsApp Image 2024-06-12 at 11 03 12](https://github.com/Anna-Kyra/proof-of-concept/assets/144000242/93421b23-6b17-4c05-ae42-87f911dd0f6c)
 
 </details>
+
+## Image randomizer in viewport
+
+<details> 
+<summary> Deze code gaat over dat er meerdere afbeeldingen worden gezien (500) dan het aantal images dat er in de api zit (22). De bedoeling is dat er afbeeldingen uit de api worden gecloned en met een randomizer worden deze mgecloned op een random volgorde. </summary>
+<br>
+
+
+
+```HTML
+<ul class="images-ul">
+            <% 
+            const aantalImages = 500
+            for( let i = 0; i < aantalImages; i++) { 
+                let randomImage = images[ Math.floor( Math.random() * images.length )  ]
+            %>
+                <li>
+                    <a href="#">
+                        <picture>
+                            <!-- <source srcset="https://fdnd-agency.directus.app/assets/<%= randomImage.image.id %>?format=avif" type="image/avif">
+                            <source srcset="https://fdnd-agency.directus.app/assets/<%= randomImage.image.id %>?format=webp" type="image/webp"> -->
+                            <img src="https://fdnd-agency.directus.app/assets/<%= randomImage.image.id %>" alt="<%= randomImage.title %>" height="<%= randomImage.image.height %>" width="<%= randomImage.image.width %>" loading="eager">
+                        </picture>
+                    </a>
+                </li>
+            <% } %>
+        </ul>
+```
+
+</details>
+
+## probeersel load more button
+
+<details> 
+<summary> Een probeersel met een load more button die werkt wanneer javascript uit zit. Kwam er niet helemaal uit om dit goed te laten werken. </summary>
+<br>
+
+```JS
+/ ROUTES
+const allImages = app.locals.storage = []; 
+let currentIndex = 0
+let offset = 0
+const images = imagesData.data  
+const sliced = images.slice(0, 22)
+// offset.push(...allImages) // ... betekent spreaden dus over alles
+// console.log(allImages)
+
+app.get('/', function (request, response) {
+    response.render('index', {
+        current: '/en', 
+        images
+    })
+})
+
+app.post('/more', (request, response) => {   
+    offset += 5 
+    shuffle(images.slice(currentIndex, offset += 5))
+    const sliced = images.slice(currentIndex, offset)
+
+    if(offset >= images.length) { 
+        
+    } 
+
+    response.render('index', {     
+        images: sliced,
+        current: '/en' 
+    })  
+})  
+
+app.get('/ar', function (request, response) {  
+    response.render('index', {
+        current: '/ar', 
+        images       
+    })
+})
+```
+> Feedback krijn:
+> Kijk voor vertalingen en je layout daar aan aanpassen eens naar [Logical Properties in CSS](https://www.voorhoede.nl/en/blog/how-to-multilingual-website-rtl-html-css/).
+
+> Qua infinite canvas: werk met query parameters op de URL (?offset=20 bijvoorbeeld) met een normale <a> link (core functionaliteit). En gebruik bijvoorbeeld een [Intersection Observer](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) als enhancement om te meten of je aan het eind van de viewport bent..
+
+</details>
