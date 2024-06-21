@@ -12,6 +12,8 @@ Links:
 * [Bouwen](https://github.com/Anna-Kyra/proof-of-concept/wiki/3.-Bouwen)
 
 
+***
+
 - Responsive images: op gecodeerd, maar avif en wepb werkt nogsteeds niet goed
 > [Permalink](https://github.com/Anna-Kyra/proof-of-concept/blob/5baf3107f08f4fc88d4d080e7901489f35c95d12/views/index.ejs#L12-L18)
 
@@ -25,14 +27,32 @@ Links:
                     </a>
 ```
 
+
+***
+
 - Mobile first: eerst mobile (1 kolom), tablet en desktop in media queries
 > [Bouwen pagina](https://github.com/Anna-Kyra/proof-of-concept/wiki/3.-Bouwen)
 
+***
+
 - Refactoren: refractor opdracht bij een medestudent (Kaan)
+> Heb geedit in op GitHub zelf in het sprint 12 project van Kan. Het meeste was het weghalen van witruimtes [Link naar de pullrequests](https://github.com/KaanKalmi/S12-proof-of-concept/pulls?q=is%3Apr+is%3Aclosed)
+
+***
 
 - Pull request: refractor opdracht bij een medestudent (Kaan)
+> Heb geedit in op GitHub zelf in het sprint 12 project van Kan. Het meeste was het weghalen van witruimtes [Link naar de pullrequests](https://github.com/KaanKalmi/S12-proof-of-concept/pulls?q=is%3Apr+is%3Aclosed)
+
+***
+
 - Feature branches: refractor opdracht bij een medestudent (patches)
+> Heb geedit in op GitHub zelf in het sprint 12 project van Kan. Het meeste was het weghalen van witruimtes [Link naar de pullrequests](https://github.com/KaanKalmi/S12-proof-of-concept/pulls?q=is%3Apr+is%3Aclosed)
+
+***
+
 - Breakdown schets: Veel verschillende schetsen om het infinite gedeelte te snappen
+> Heb veel verschillende schetsen gehad en na feedback heb ik deze schetsen verbeterd. Ik heb daarom veel verschillende breakdown schetsen gemaakt over de feedback die ik heb gekregen met de nadruk op moeilijke dingen. Link naar [ontwerpfase](https://github.com/Anna-Kyra/proof-of-concept/wiki/2.-Ontwerpen)
+
 - Zero-state schets: opdracht
 - user testing
 - Loading optimization: heb er wel over nagedacht om hier rekening mee te houden, maar ik heb een column display en hierbij weet je niet welke images in de viewport zijn en welke niet. Dus daarom zijn alle images lazy loading eager
